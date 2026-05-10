@@ -21,6 +21,14 @@ android {
             useSupportLibrary = true
         }
     }
+    signingConfigs {
+        create("release") {
+            storeFile = file("fittrack.jks")
+            storePassword = "fittrack2026"
+            keyAlias = "fittrack"
+            keyPassword = "fittrack2026"
+        }
+    }
 
     buildTypes {
         release {
@@ -29,6 +37,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            signingConfig = signingConfigs.getByName("release")
         }
     }
     compileOptions {
