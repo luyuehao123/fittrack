@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mint_green">#FF4CAF8D</color>
+    <color name="mint_green_dark">#FF66BB6A</color>
+    <color name="mint_green_container">#FFB2DFDB</color>
+    <color name="orange_accent">#FFFF8C42</color>
+    <color name="orange_accent_dark">#FFFFAB40</color>
+    <color name="background_light">#FFFAFAF5</color>
+    <color name="background_dark">#FF1A1A1A</color>
+    <color name="surface_dark">#FF242424</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
